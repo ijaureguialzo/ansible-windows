@@ -1,0 +1,7 @@
+---
+- name: Configurar el servidor
+  hosts: all
+  vars:
+    ansible_python_interpreter: auto_silent
+  roles:
+    - actualizar
